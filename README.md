@@ -2,21 +2,13 @@
 
 雲居の文庫（くもゐのふみぐら）の一作品です。著作権の保護期間が満了した刊本から起こした本文を、誰でも読み・使い・直せるように置いています。
 
-**サイトで読む：[日本三代実録（雲居の文庫（くもゐのふみぐら））](https://informanellica.com/kumoi-no-fumigura/read.html?work=kokushi-nihon-sandai-jitsuroku)**（原本の画像の表示、修正案の送信ができます）
+**サイトで読む：[日本三代実録（雲居の文庫（くもゐのふみぐら））](https://informanellica.com/kumoi-no-fumigura/read.html?work=kokushi-nihon-sandai-jitsuroku)**（訳との対訳、原本の画像の表示、修正案の送信ができます）
 
 | | |
 |---|---|
 | 分類 | 歴史 |
-| 種類 | 史書 |
-| 成立 | 平安前期 |
-| 作者 | 藤原時平ら 撰 |
-| 分量 | 365段落・418,893字 |
-| 作中歌 | 0首 |
+| 分量 | 365段落・414,905字 |
 | 状態 | 未校正 |
-
-## 作品について
-
-六国史の最後の書。清和・陽成・光孝の三代、天安2年から仁和3年までのおよそ三十年の事績を漢文の編年体で詳しく記す。ここの本文は『国史大系』第4巻の活字本により、巻末に校訂の奥書と刊本の跋が入る。
 
 ## 底本
 
@@ -33,12 +25,14 @@
 | パス | 中身 |
 |---|---|
 | `honbun/` | 本文。1 行が 1 段落で、`段落ID<TAB>本文` の形です。原本の行の切れ目は ⏎ で示しています（⏎ は改行の印で、本文の字ではありません）。50段落ごとにファイルを分けています（8ファイル）。 |
-| `uta.tsv` | 作中歌の一覧（番号・段落ID・本文・読み・詠み手・種別・原本のコマ）。 |
+| `yaku/` | 現代語訳。1 行が 1 段落（歌集は 1 首）で、`段落ID<TAB>訳<TAB>出典` の形です。出典の欄が空の訳は、このプロジェクトで作ったものです（AI を使っています）。本文と同じファイル分けです。 |
 | `kokushi-nihon-sandai-jitsuroku.json` | 本文・底本・作品の説明・作中歌のデータをまとめた JSON（訳は入れず、`yaku/` だけに置いています）。段落ごとに原本のコマ番号があります。 |
 
 段落ID（例: `kokushi-nihon-sandai-jitsuroku-0001`）は、本文を直しても変わりません。原本の画像は、底本のリンクからコマ番号で見られます。
 
 ## 誤りを見つけたら
+
+訳の誤りや、もっとよい訳は、[「訳の誤り」の Issue](https://github.com/kumoi-no-fumigura/kokushi-nihon-sandai-jitsuroku/issues/new?template=yaku.yml) か、`yaku/` の該当行を直した Pull Request で知らせてください。
 
 
 - **Issue で知らせる**：[「本文の誤り」の Issue を作る](https://github.com/kumoi-no-fumigura/kokushi-nihon-sandai-jitsuroku/issues/new?template=teisei.yml)。段落ID・いまの本文・直した本文・根拠を書いてください。
